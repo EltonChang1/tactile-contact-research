@@ -2,7 +2,7 @@
 
 We study how a robot can learn about a new contact after a few short touches, then use that information to predict forces, movement and tactile readings. The long-term goal is an **action-conditioned contact world model connected to a physics engine**.
 
-**Current status — 11 October 2026:** this repository implements brief-touch **vibration-spectrum prediction** and checked development comparisons. Force identification, physical motion simulation and robot control are later milestones.
+This repository implements brief-touch **vibration-spectrum prediction** and checked development comparisons. Force identification, physical motion simulation and robot control are later milestones.
 
 ## Contents
 
